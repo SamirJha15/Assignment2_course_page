@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CS6.302 - Software System Development — Final (Complete)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f6f8fb; --card:#ffffff; --muted:#556; --accent:#0b6cff;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:linear-gradient(180deg,var(--bg),#eef3ff);color:#0b2545}
+    header{backdrop-filter: blur(6px); background:linear-gradient(180deg,rgba(255,255,255,0.6),rgba(255,255,255,0.4));position:sticky;top:0;z-index:40;border-bottom:1px solid rgba(11,44,77,0.06)}
+    .wrap{max-width:1100px;margin:0 auto;padding:18px;display:flex;align-items:center;justify-content:space-between}
+    .brand h1{font-size:18px;margin:0}
+    .brand .meta{font-size:13px;color:var(--muted)}
+    nav{display:flex;gap:8px}
+    nav a{padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--muted);font-weight:600;}
+    nav a:hover{background:rgba(11,108,255,0.08);color:var(--accent)}
+    main{max-width:1100px;margin:14px auto;padding:0 18px 80px}
+    .card{background:var(--card);border-radius:12px;padding:16px;box-shadow:0 6px 18px rgba(11,34,68,0.06);overflow:auto;margin-bottom:18px}
+    h2{margin-top:0}
+    .section{line-height:1.5; scroll-margin-top: 92px;} /* ensures anchor links land correctly under sticky header */
+    table{width:100%;border-collapse:collapse;font-size:14px}
+    th,td{padding:8px;border-bottom:1px solid #eef3ff;text-align:left;vertical-align:top}
+    th{background:linear-gradient(90deg,#fafcff,#fbfdff);position:sticky;top:0}
+    .search{display:flex;gap:8px;align-items:center;margin-bottom:12px}
+    input[type="search"]{flex:1;padding:8px;border-radius:8px;border:1px solid #e6eefc}
+    .btn{display:inline-block;padding:8px 12px;border-radius:8px;background:var(--accent);color:white;text-decoration:none;font-weight:600}
+    footer{padding:28px 0;text-align:center;color:var(--muted);font-size:13px}
+    @media(max-width:900px){nav{flex-wrap:wrap;justify-content:center}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand" style="display:flex;flex-direction:column;">
+        <h1>CS6.302 — Software System Development</h1>
+        <div class="meta">Software Engineering Research Center, IIIT Hyderabad — Monsoon 2025</div>
+      </div>
+      <nav aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#hours">Lecture/Lab Hours</a>
+        <a href="#policy">Course Policy</a>
+        <a href="#lectures">Lectures</a>
+        <a href="#labs">Lab</a>
+        <a href="#exams">Exams</a>
+        <a href="#staff">Staff</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="card section">
+      <h2>About</h2>
+      <p>
+        Software System Development is a graduate-level course that equips students with a comprehensive understanding of the principles, tools, and practices involved in designing and building modern software systems. Emphasizing a systems-oriented perspective, the course explores foundational and contemporary topics including Operating Systems, Computer Networks, Software Engineering methodologies, and Database Systems (both relational and NoSQL).
+      </p>
+      <p>
+        Students will gain practical experience with industry-relevant tools and technologies such as Bash scripting, SQL, NoSQL databases, HTML, CSS, JavaScript, front-end frameworks, RESTful APIs, Python, and Flask. The course focuses on building scalable, maintainable, and secure software systems while fostering an appreciation for system integration, version control, development workflows, and deployment strategies.
+      </p>
+      <p>Designed for students with a fundamental background in programming, this course bridges theory and practice, preparing them to contribute effectively to complex software development projects in both research and industry settings.</p>
+    </section>
+
+    <section id="hours" class="card section">
+      <h2>Lecture / Lab / Office Hours</h2>
+      <p>The lectures will be in-person and will be conducted by the Instructor. The lab sessions will be in-person and will be conducted by the Teaching Assistants. The lecture material (slides, lecture notes, Supplementary Material) can be accessed from this website. The lecture and lab hours are mentioned below:</p>
+      <ul>
+        <li><strong>Lecture</strong> : 8:30 AM to 9:55 AM - Tuesdays and Fridays - Lecture Hall: H-205 - 29 Classes</li>
+        <li><strong>Lab/Tutorial</strong> : 2:00 PM to 3:00 PM @ SH1 &amp; 2:00 PM to 5:00 PM - Friday - Lecture Hall: SH1 - 14 Sessions</li>
+      </ul>
+      <p><strong>Office Hours:</strong> There are no specific instructor office hours. Instructor is available to meet all the students for 15 minutes before every class to address any queries or concerns. You can also directly write to instructor at saianirudh.karre[at]iiit.ac.in to get your queries addressed. TA office hours can be found on the course portal.</p>
+    </section>
+
+    <section id="policy" class="card section">
+      <h2>Course Policy</h2>
+      <ul>
+        <li><strong>Teaching and Learning Methodology:</strong> This course is designed in such a manner to help learners get the essence of principles behind good software system development. Learners will be taught concepts by making them work on real-life problems. This will promote deeper engagement, deeper understanding and resembles the true career situation. Overall Course Notes can be found on the course page.</li>
+        <li><strong>Academic Honesty:</strong> If A helps B in a Task X → B doesn't get opportunity to do task X, B doesn't learn the skill to do task X, B gets spoilt-dependent-unfit for jobs requiring skills of task X. If you want to help, help to learn!</li>
+        <li><strong>Zero Tolerance on Plagiarism:</strong> This course requires student to submit assignments, participate in in-class activities, give mid and final exams, work with groups on projects and so on. Any forms of cheating or plagiarism will result in a score of “0” for projects, assignments or exams. Egregious cases will result in a grade of “F” for the course.</li>
+        <li><strong>Absentee policy:</strong> You are expected to attend and participate in all lectures and lab sessions (graded or ungraded). However, if any quiz/activity is held during the lecture session that you are absent, you will be given a ‘0’ for the same. There will be NO make up classes/quizzes/activities.</li>
+        <li><strong>Miscellaneous Instructions:</strong> Given the subject is based on building software systems, ensure you have a laptop with decent configuration. Participate in in-class discussions, interact with the instructor and TAs during labs. You are expected to attend the class with your personal machine.</li>
+        <li><strong>Use of AI Tools:</strong> Students are free to use different AI tools like ChatGPT, Co-pilot, etc. for the course assignments/activities. However, please mention what tools and how they have been used in the submission report.</li>
+        <li><strong>Submission Deadlines:</strong> Considering this course has more than 100+ enrolled students, there will be NO extensions for any graded task. It is your responsibility to submit an assignment or a lab activity on a prescribed deadline.</li>
+        <li><strong>Grading Policy:</strong> After a grade is released, students may request re-evaluation within a week. Late submissions will not be entertained unless there is a genuine health reason and appropriate documentation.</li>
+      </ul>
+
+      <h3>Grading Distribution</h3>
+      <table>
+        <thead><tr><th>Deliverable</th><th>Weightage</th></tr></thead>
+        <tbody>
+          <tr><td>Assignment (4)</td><td>15%</td></tr>
+          <tr><td>Lab Activities (14)</td><td>15%</td></tr>
+          <tr><td>Practice and Class Activity (5)</td><td>10%</td></tr>
+          <tr><td>QUIZ (2)</td><td>10%</td></tr>
+          <tr><td>MID Exam (Team Hackathon)</td><td>10%</td></tr>
+          <tr><td>Final Exam (Team Project)</td><td>40%</td></tr>
+        </tbody>
+      </table>
+
+      <h3>Evaluation Rubric</h3>
+      <table>
+        <thead><tr><th>Category</th><th>Exceptional (100%)</th><th>Acceptable (70%)</th><th>Beginning (30%)</th><th>No Response (0%)</th></tr></thead>
+        <tbody>
+          <tr><td>Input (15%)</td><td>All inputs are working as per the requirements</td><td>Inputs are partially working</td><td>At least one input is working</td><td>None are working</td></tr>
+          <tr><td>Logic (60%)</td><td>Logic is accurate and as per the requirements</td><td>Logic is almost correct</td><td>Logic is partially correct</td><td>Logic is incorrect</td></tr>
+          <tr><td>Output (15%)</td><td>All outputs returned as per requirements</td><td>Outputs partially returned</td><td>At least one output returned</td><td>No outputs returned</td></tr>
+          <tr><td>Submission (10%)</td><td>Script submissions are correct and as per requirements</td><td>Script submissions partially correct</td><td>At least one part correct</td><td>Script submissions incorrect</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="lectures" class="card section">
+      <h2>Lecture Schedule &amp; Content</h2>
+      <div class="search"><input id="lectureFilter" type="search" placeholder="Search lecture table (e.g., 'JavaScript', '09-Sep')"></div>
+      <div style="overflow:auto">
+        <table id="lectureTable">
+          <thead><tr><th>S.No</th><th>Schedule</th><th>Lecture Content</th><th>Material</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>01-Aug-25 (Friday)</td><td>Course Intro - Software Systems</td><td>Slides / Notes</td></tr>
+            <tr><td>2</td><td>05-Aug-25 (Tuesday)</td><td>Relational Data</td><td>Slides / Notes</td></tr>
+            <tr><td>3</td><td>08-Aug-25 (Friday)</td><td>Unstructured Data - Session 1</td><td>Slides / Notes</td></tr>
+            <tr><td>4</td><td>12-Aug-25 (Tuesday)</td><td>Unstructured Data - Session 2 (Cancelled - Rain)</td><td>Notes / Scripts</td></tr>
+            <tr><td>5</td><td>19-Aug-25 (Tuesday)</td><td>Unstructured Data - Session 2</td><td>Practice / Notes</td></tr>
+            <tr><td>6</td><td>22-Aug-25 (Friday)</td><td>Web - HTML</td><td>Slides / HTML-Slides / Notes / Scripts</td></tr>
+            <tr><td>7</td><td>26-Aug-25 (Tuesday)</td><td>Web - CSS</td><td>Notes / Scripts</td></tr>
+            <tr><td>8</td><td>29-Aug-25 (Friday)</td><td>JavaScript - Session 1</td><td>Scripts / Slides</td></tr>
+            <tr><td>9</td><td>02-Sep-25 (Tuesday)</td><td>JavaScript Session 2</td><td>Scripts / Notes</td></tr>
+            <tr><td>10</td><td>04-Sep-25 (Thursday)</td><td>JavaScript Session 3 (Cancelled)</td><td>Scripts / Notes</td></tr>
+            <tr><td>11</td><td>09-Sep-25 (Tuesday)</td><td>JavaScript Session 3</td><td>Notes / Scripts</td></tr>
+            <tr><td>12</td><td>12-Sep-25 (Friday)</td><td>React JS</td><td>Slides / Notes / Scripts</td></tr>
+            <tr><td>13</td><td>26-Sep-25 (Friday)</td><td>SE Practices</td><td>Slides</td></tr>
+            <tr><td>14</td><td>26-Sep-25 (Friday)</td><td>System Design (2PM-5PM)</td><td>Slides</td></tr>
+            <tr><td>15</td><td>30-Sep-25 (Tuesday)</td><td>SHELL - Session 1</td><td>Notes / Slides</td></tr>
+            <tr><td>16</td><td>03-Oct-25 (Friday)</td><td>SHELL - Session 2</td><td>Notes / Slides</td></tr>
+            <tr><td>17</td><td>07-Oct-25 (Tuesday)</td><td>Python - Session 1</td><td>Notes / Slides</td></tr>
+            <tr><td>18</td><td>10-Oct-25 (Friday)</td><td>Python - Session 2</td><td>Notes / Slides</td></tr>
+            <tr><td>19</td><td>14-Oct-25 (Tuesday)</td><td>Python - Session 3</td><td>Notes / Slides</td></tr>
+            <tr><td>20</td><td>17-Oct-25 (Friday)</td><td>Python - Session 4</td><td>Notes / Slides</td></tr>
+            <tr><td>21</td><td>24-Oct-25 (Friday)</td><td>Python - Session 5</td><td>Notes / Slides</td></tr>
+            <tr><td>22</td><td>28-Oct-25 (Tuesday)</td><td>Python - Session 6</td><td>Notes / Slides</td></tr>
+            <tr><td>23</td><td>31-Oct-25 (Friday)</td><td>Python - Session 7</td><td>Notes / Slides</td></tr>
+            <tr><td>24</td><td>07-Nov-25 (Friday)</td><td>Python - Session 8</td><td>Notes / Slides</td></tr>
+            <tr><td>25</td><td>11-Nov-25 (Tuesday)</td><td>Python - Session 9</td><td>Notes / Slides</td></tr>
+            <tr><td>26</td><td>14-Nov-25 (Friday)</td><td>Python - Session 10</td><td>Notes / Slides</td></tr>
+            <tr><td>27</td><td>18-Nov-25 (Tuesday)</td><td>Retrospection</td><td>Notes / Slides</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="labs" class="card section">
+      <h2>Lab Schedule &amp; Content</h2>
+      <div style="overflow:auto">
+        <table>
+          <thead><tr><th>Lab No.</th><th>Schedule</th><th>Topic</th><th>Notes</th></tr></thead>
+          <tbody>
+            <tr><td>01</td><td>07-Aug-2025 (Friday)</td><td>Git Session</td><td>Slides / Activity</td></tr>
+            <tr><td>02</td><td>14-Aug-2025 (Thursday)</td><td>SQL Session</td><td>Slides / Activity</td></tr>
+            <tr><td>03</td><td>21-Aug-2025 (Thursday)</td><td>NoSQL Session</td><td>Slides / Activity / Example</td></tr>
+            <tr><td>04</td><td>28-Aug-2025 (Thursday)</td><td>DOM</td><td>Slides & Activity</td></tr>
+            <tr><td>05</td><td>04-Sept-2025 (Friday)</td><td>JS Session</td><td>Slides & Activity</td></tr>
+            <tr><td>06</td><td>18-Sept-2025 (Thursday)</td><td>Browser Events</td><td>Slides & Activity</td></tr>
+            <tr><td>07</td><td>16-Sept-2025 (Friday)</td><td>MERN Session - NodeJS</td><td>Slides / Boiler Code</td></tr>
+            <tr><td>08</td><td>19-Sept-2025 (Friday)</td><td>MERN App - Session 2</td><td>Boiler Code</td></tr>
+            <tr><td>09</td><td>20-Sept-2025 (Saturday)</td><td>MERN App - Session 3</td><td>Slides / Activity</td></tr>
+            <tr><td>10</td><td>03-Oct-2025 (Friday)</td><td>Effort Estimation and System Design</td><td>Activity</td></tr>
+            <tr><td>11</td><td>09-Oct-2025 (Thursday)</td><td>SHELL Session</td><td>Slides / Activity</td></tr>
+            <tr><td>12</td><td>10-Oct-2025 (Friday)</td><td>Python Session 1</td><td>Slides / Activity</td></tr>
+            <tr><td>13</td><td>17-Oct-2025 (Friday)</td><td>Python Session 2</td><td>Slides / Activity</td></tr>
+            <tr><td>14</td><td>23-Oct-2025 (Thursday)</td><td>Python Session 3</td><td>Slides / Activity</td></tr>
+            <tr><td>15</td><td>24-Oct-2025 (Friday)</td><td>Python Session 4</td><td>Slides / Activity</td></tr>
+            <tr><td>16</td><td>07-Nov-2025 (Friday)</td><td>FASTAPI-Session 1</td><td>Slides / Activity</td></tr>
+            <tr><td>17</td><td>14-Nov-2025 (Friday)</td><td>FASTAPI-Session 2</td><td>Slides / Activity</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="exams" class="card section">
+      <h2>Exams</h2>
+      <div style="overflow:auto">
+        <table>
+          <thead><tr><th>S.No</th><th>Exam Type</th><th>Announcement</th><th>Submission Due</th><th>Material</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>Assignment - SQL, NoSQL</td><td>15-Aug-2025</td><td>05-Sept-2025</td><td>Paper</td></tr>
+            <tr><td>2</td><td>Assignment - Web</td><td>06-Sept-2025</td><td>05-Oct-2025</td><td>Paper</td></tr>
+            <tr><td>3</td><td>Assignment - SHELL</td><td>05-Oct-2025</td><td>19-Oct-2025</td><td>Paper / Key</td></tr>
+            <tr><td>4</td><td>Assignment - Python</td><td>20-Oct-2025</td><td>10-Nov-2025</td><td>Paper / Key</td></tr>
+            <tr><td>5</td><td>SQL Practice</td><td>05-Aug-2025</td><td>10-Aug-2025</td><td>Paper</td></tr>
+            <tr><td>6</td><td>QUIZ 1</td><td>29-Aug-2025 2:30 PM</td><td>29-Aug-2025 3:30 PM</td><td>Paper & Key</td></tr>
+            <tr><td>7</td><td>QUIZ 2</td><td>31-Oct-2025 2:30 PM</td><td>31-Oct-2025 3:30 PM</td><td>Paper & Key</td></tr>
+            <tr><td>8</td><td>MID Exam</td><td>26-Sept-2025 10:00 PM</td><td>28-Sept-2025 10:00 PM</td><td>Paper</td></tr>
+            <tr><td>9</td><td>Final Project</td><td>01-Sept-2025</td><td>02-Dec-2025</td><td>Paper & Key</td></tr>
+            <tr><td>10</td><td>Class Activity - Profile Page</td><td>26-Aug-2025</td><td>26-Aug-2025</td><td>Submission</td></tr>
+            <tr><td>11</td><td>Class Activity - SHELL</td><td>10-Oct-2025</td><td>10-Oct-2025</td><td>Paper & Key</td></tr>
+            <tr><td>12</td><td>Class Activity - Python</td><td>14-Nov-2025</td><td>14-Nov-2025</td><td>Paper & Key</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="staff" class="card section">
+      <h2>Staff</h2>
+      <p><strong>Instructors:</strong> Dr. Abhishek Singh, Dr. Sai Anirudh Karre</p>
+      <p><strong>Teaching Assistants:</strong> Chirag Dhamija, Tejas Cavale, Divyansh Pandey, Aaditya Vardhan Narain, Kunal Kamalkishire Bhosikar, Chandrasekar S, Ashwani Raj, Hiya Bhatt</p>
+    </section>
+
+    <section id="links" class="card section">
+      <h2>Important Links</h2>
+      <ul>
+        <li><a href="https://intranet.iiit.ac.in" target="_blank">Monsoon 2025 Almanac (intranet)</a></li>
+        <li><a href="https://courses.iiit.ac.in" target="_blank">Courses Portal</a></li>
+        <li><a href="https://sai11101989.github.io/cs6302_ssd_monsoon2025.html" target="_blank">Original Course Page (raw)</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="card" style="text-align:center">
+    Course site hosted by github.io • Course Policy credits to Dr. Raghu Reddy &amp; Dr. Karthik Vaidhyanathan • © IIIT Hyderabad
+  </footer>
+
+  <script>
+    // Basic search filter for lecture table
+    document.getElementById('lectureFilter').addEventListener('input', function(e){
+      const q = e.target.value.trim().toLowerCase();
+      const rows = document.querySelectorAll('#lectureTable tbody tr');
+      rows.forEach(r=>{
+        const text = r.innerText.toLowerCase();
+        r.style.display = (text.indexOf(q) !== -1) ? '' : 'none';
+      });
+    });
+  </script>
+</body>
+</html>
